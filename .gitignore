@@ -1,0 +1,41 @@
+## --- Visual Studio & .NET ---
+
+# Pastas de Build (Binários e ficheiros temporários de compilação)
+[Bb]in/
+[Oo]bj/
+[Aa]rm/
+[Aa]rm64/
+[Xx]64/
+[Xx]86/
+
+# Ficheiros gerados pelo Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+# NuGet Packages (as bibliotecas são restauradas via comando)
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Resultados de Testes
+TestResults/
+*.trx
+
+# Ficheiros de Log
+*.log
+
+## --- Outras Ferramentas ---
+
+# Pasta do Visual Studio Code
+.vscode/
+
+# Ficheiros do Sistema Operativo
+Thumbs.db
+.DS_Store
+
+# Ficheiros de Publicação (Publish)
+publish/
+*.pubxml
