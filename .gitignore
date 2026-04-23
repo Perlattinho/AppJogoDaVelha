@@ -1,41 +1,62 @@
-## --- Visual Studio & .NET ---
-
-# Pastas de Build (Binários e ficheiros temporários de compilação)
+## --- .NET / C# / XAML ---
 [Bb]in/
 [Oo]bj/
 [Aa]rm/
 [Aa]rm64/
 [Xx]64/
 [Xx]86/
+*.swp
+*.lut
+*.vshost.*
+*.vshost.exe.manifest
+*.manifest
+*.nosync
 
-# Ficheiros gerados pelo Visual Studio
+## --- Visual Studio ---
 .vs/
 *.user
 *.userosscache
 *.sln.docstates
 *.suo
+*.ide/
+*.ncb
+*.opendb
+*.pch
+*.sdf
+*.cache
+*.queriestime
+*.db-shm
+*.db-wal
 
-# NuGet Packages (as bibliotecas são restauradas via comando)
+## --- NuGet ---
+# Não ignoramos o 'nuget.config', apenas a pasta de pacotes
 packages/
+!**/packages/build/
 *.nuget.props
 *.nuget.targets
+node_modules/
 
-# Resultados de Testes
+## --- Segredos e Configurações de Ambiente ---
+# NUNCA envies segredos para o Git
+appsettings.Development.json
+secrets.json
+.env
+*.dev.config
+
+## --- Resultados de Testes e Cobertura ---
 TestResults/
 *.trx
+*.coverage
+*.coveragexml
+_TeamCity*
 
-# Ficheiros de Log
-*.log
-
-## --- Outras Ferramentas ---
-
-# Pasta do Visual Studio Code
+## --- Outros Editores (JetBrains Rider / VS Code) ---
+.idea/
 .vscode/
+*.sln.iml
 
-# Ficheiros do Sistema Operativo
-Thumbs.db
+## --- Sistema Operativo ---
 .DS_Store
-
-# Ficheiros de Publicação (Publish)
-publish/
-*.pubxml
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
